@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28 12:42 KST",
+  "updated_at": "2026-11-29 11:50 KST",
   "metrics": {
     "us10y": {
       "value": 4.936,
@@ -24,7 +24,7 @@
       "note": "4.94% — 금리 부담 구간"
     },
     "dxy": {
-      "value": 104.014,
+      "value": 104.01,
       "prev_day": 103.67,
       "prev_week": 103.81,
       "prev_month": 102.19,
@@ -41,7 +41,7 @@
         104.32,
         103.81,
         103.67,
-        104.014
+        104.01
       ],
       "note": "104.01 — 달러 강세 / 신흥국 부담"
     },
@@ -68,7 +68,7 @@
       "note": "$83.08 — 적정 범위 (70~85)"
     },
     "gold": {
-      "value": 3668.5,
+      "value": 3639.6001,
       "prev_day": 3535.8,
       "prev_week": 3515.3999,
       "prev_month": 4051.6001,
@@ -85,9 +85,9 @@
         3651.3999,
         3561.8999,
         3535.8,
-        3668.5
+        3639.6001
       ],
-      "note": "$3,668 — US10Y·DXY 하락 시 강세"
+      "note": "$3,640 — US10Y·DXY 하락 시 강세"
     }
   },
   "economic_announcements": [
@@ -150,20 +150,20 @@
   ],
   "key_news": [
     {
-      "title": "The Federal Reserve sends a troubling signal to S&P 500 investors",
-      "body": "The Fed is sending a message to stock investors, and Wall Street is starting to listen.",
+      "title": "The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. ",
+      "body": "The S&P 500 had its worst sell-off in 18 months during the week ending Nov. 20.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "Take This Quick Test to See How Much You Could Lose if the Stock Market Returns ",
-      "body": "The S&P 500 has had a whale of a decade so far. What happens if the artificial, AI-driven, mega-cap momentum finally exhausts itself?",
+      "title": "She Plans to Retire in Early 2028 With a $1.2 Million 401(k), 80% in Stocks. If ",
+      "body": "Consider a hypothetical saver who plans to retire in early 2028 with $1.2 million in a Traditional 401(k), 80% of it in stocks. Her reasoning is simple. Strategists expect corporate profits to rise an",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "Dow Jones Futures: Stock Market Makes Bullish Move, Tesla Leads 7 New Buys; Nvid",
-      "body": "In a wild, powerful market week, Tesla stock leads new buys. Nvidia's Jensen Huang is heading to Capitol Hill.",
+      "title": "A Bear Market Is Coming Eventually. Warren Buffett Says This Is the Smartest Mov",
+      "body": "The market is wavering, and the right investing strategy is more crucial than ever.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     }
