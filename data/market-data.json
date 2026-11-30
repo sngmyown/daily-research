@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 11:50 KST",
+  "updated_at": "2026-11-30 12:08 KST",
   "metrics": {
     "us10y": {
       "value": 4.936,
@@ -24,13 +24,12 @@
       "note": "4.94% — 금리 부담 구간"
     },
     "dxy": {
-      "value": 104.01,
-      "prev_day": 103.67,
-      "prev_week": 103.81,
-      "prev_month": 102.19,
-      "prev_year": 99.46,
+      "value": 104.188,
+      "prev_day": 104.01,
+      "prev_week": 104.32,
+      "prev_month": 101.88,
+      "prev_year": 99.41,
       "history": [
-        102.91,
         103.17,
         103.41,
         103.55,
@@ -41,18 +40,18 @@
         104.32,
         103.81,
         103.67,
-        104.01
+        104.01,
+        104.188
       ],
-      "note": "104.01 — 달러 강세 / 신흥국 부담"
+      "note": "104.19 — 달러 강세 / 신흥국 부담"
     },
     "wti": {
-      "value": 83.08,
-      "prev_day": 83.68,
-      "prev_week": 83.98,
-      "prev_month": 102.78,
-      "prev_year": 58.55,
+      "value": 83.6,
+      "prev_day": 83.08,
+      "prev_week": 80.17,
+      "prev_month": 104.12,
+      "prev_year": 59.32,
       "history": [
-        86.53,
         88.74,
         88.56,
         85.72,
@@ -63,18 +62,18 @@
         80.17,
         82.05,
         83.68,
-        83.08
+        83.08,
+        83.6
       ],
-      "note": "$83.08 — 적정 범위 (70~85)"
+      "note": "$83.60 — 적정 범위 (70~85)"
     },
     "gold": {
-      "value": 3639.6001,
-      "prev_day": 3535.8,
-      "prev_week": 3515.3999,
-      "prev_month": 4051.6001,
-      "prev_year": 4254.8999,
+      "value": 3695.3999,
+      "prev_day": 3639.6001,
+      "prev_week": 3651.3999,
+      "prev_month": 3898.8999,
+      "prev_year": 4274.7998,
       "history": [
-        4000.5,
         3885.3,
         3886.3,
         3853.0,
@@ -85,9 +84,10 @@
         3651.3999,
         3561.8999,
         3535.8,
-        3639.6001
+        3639.6001,
+        3695.3999
       ],
-      "note": "$3,640 — US10Y·DXY 하락 시 강세"
+      "note": "$3,695 — US10Y·DXY 하락 시 강세"
     }
   },
   "economic_announcements": [
@@ -150,20 +150,20 @@
   ],
   "key_news": [
     {
-      "title": "The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. ",
-      "body": "The S&P 500 had its worst sell-off in 18 months during the week ending Nov. 20.",
+      "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
+      "body": "A SpaceX-Tesla merger is close. Nvidia's Jensen Huang is heading to Capitol Hill.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "She Plans to Retire in Early 2028 With a $1.2 Million 401(k), 80% in Stocks. If ",
-      "body": "Consider a hypothetical saver who plans to retire in early 2028 with $1.2 million in a Traditional 401(k), 80% of it in stocks. Her reasoning is simple. Strategists expect corporate profits to rise an",
+      "title": "‘I Have Not Felt This Gut Punched Since 2008,’ Says ‘Big Short’ Investor Steve E",
+      "body": "Steve Eisman says Nvidia's board rehiring Jensen Huang left him feeling the way the 2008 bailouts did. His number for index fund owners: AI and the companies fueled by it are probably at least 60% of ",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "A Bear Market Is Coming Eventually. Warren Buffett Says This Is the Smartest Mov",
-      "body": "The market is wavering, and the right investing strategy is more crucial than ever.",
+      "title": "U.S. stock index futures rise as markets look to bigger rebound in tech",
+      "body": "Investing.com-- U.S. stock index futures rose on Monday, heralding a recovery on Wall Street as it rebounded from deep losses through October and November.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     }
