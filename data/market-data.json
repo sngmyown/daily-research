@@ -1,15 +1,13 @@
 {
-  "updated_at": "2026-12-01 19:24 KST",
+  "updated_at": "2026-12-03 02:14 KST",
   "metrics": {
     "us10y": {
-      "value": 4.923,
-      "prev_day": 4.936,
-      "prev_week": 4.918,
-      "prev_month": 4.929,
-      "prev_year": 4.096,
+      "value": 5.068,
+      "prev_day": 5.054,
+      "prev_week": 4.848,
+      "prev_month": 4.894,
+      "prev_year": 4.086,
       "history": [
-        5.103,
-        5.154,
         5.121,
         5.103,
         5.066,
@@ -19,18 +17,19 @@
         4.904,
         4.848,
         4.936,
-        4.923
+        4.923,
+        5.054,
+        5.068
       ],
-      "note": "4.92% — 금리 부담 구간"
+      "note": "5.07% — 고금리 / Gold 불리"
     },
     "dxy": {
-      "value": 104.167,
-      "prev_day": 104.39,
-      "prev_week": 103.81,
+      "value": 104.874,
+      "prev_day": 104.72,
+      "prev_week": 103.67,
       "prev_month": 101.75,
-      "prev_year": 99.41,
+      "prev_year": 99.36,
       "history": [
-        103.41,
         103.55,
         103.49,
         103.86,
@@ -41,18 +40,18 @@
         103.67,
         104.01,
         104.39,
-        104.167
+        104.72,
+        104.874
       ],
-      "note": "104.17 — 달러 강세 / 신흥국 부담"
+      "note": "104.87 — 달러 강세 / 신흥국 부담"
     },
     "wti": {
-      "value": 83.47,
-      "prev_day": 82.4,
-      "prev_week": 82.05,
+      "value": 86.57,
+      "prev_day": 86.41,
+      "prev_week": 83.68,
       "prev_month": 96.46,
-      "prev_year": 59.32,
+      "prev_year": 58.64,
       "history": [
-        88.56,
         85.72,
         86.01,
         83.26,
@@ -63,18 +62,18 @@
         83.68,
         83.08,
         82.4,
-        83.47
+        86.41,
+        86.57
       ],
-      "note": "$83.47 — 적정 범위 (70~85)"
+      "note": "$86.57 — 정상 범위 상단"
     },
     "gold": {
-      "value": 3678.3,
-      "prev_day": 3665.8,
-      "prev_week": 3561.8999,
+      "value": 3668.7,
+      "prev_day": 3627.7,
+      "prev_week": 3535.8,
       "prev_month": 3969.6001,
-      "prev_year": 4274.7998,
+      "prev_year": 4220.7998,
       "history": [
-        3886.3,
         3853.0,
         3864.2,
         3741.8999,
@@ -85,85 +84,86 @@
         3535.8,
         3639.6001,
         3665.8,
-        3678.3
+        3627.7,
+        3668.7
       ],
-      "note": "$3,678 — US10Y·DXY 하락 시 강세"
+      "note": "$3,669 — US10Y·DXY 하락 시 강세"
     }
   },
   "economic_announcements": [
-    {
-      "name": "S&P Global Manufacturing PMI Final",
-      "actual": "미발표",
-      "forecast": "—",
-      "previous": "—",
-      "status": "upcoming"
-    },
-    {
-      "name": "ISM Manufacturing Employment",
-      "actual": "미발표",
-      "forecast": "52.5",
-      "previous": "52.4",
-      "status": "upcoming"
-    },
-    {
-      "name": "ISM Manufacturing New Orders",
-      "actual": "미발표",
-      "forecast": "—",
-      "previous": "55.5",
-      "status": "upcoming"
-    },
-    {
-      "name": "ISM Manufacturing Prices",
-      "actual": "미발표",
-      "forecast": "72",
-      "previous": "75.2",
-      "status": "upcoming"
-    },
-    {
-      "name": "ISM Manufacturing PMI",
-      "actual": "미발표",
-      "forecast": "55",
-      "previous": "55.5",
-      "status": "upcoming"
-    },
-    {
-      "name": "Dallas Fed Services Revenues Index",
-      "actual": "미발표",
-      "forecast": "—",
-      "previous": "4.4",
-      "status": "upcoming"
-    },
-    {
-      "name": "Dallas Fed Services Index",
-      "actual": "미발표",
-      "forecast": "—",
-      "previous": "4",
-      "status": "upcoming"
-    },
     {
       "name": "Jobless Claims 4-week Average",
       "actual": "미발표",
       "forecast": "—",
       "previous": "196",
       "status": "upcoming"
+    },
+    {
+      "name": "Initial Jobless Claims",
+      "actual": "미발표",
+      "forecast": "195",
+      "previous": "189",
+      "status": "upcoming"
+    },
+    {
+      "name": "Continuing Jobless Claims",
+      "actual": "미발표",
+      "forecast": "1720",
+      "previous": "1697",
+      "status": "upcoming"
+    },
+    {
+      "name": "S&P Global Services PMI Final",
+      "actual": "미발표",
+      "forecast": "—",
+      "previous": "—",
+      "status": "upcoming"
+    },
+    {
+      "name": "S&P Global Composite PMI Final",
+      "actual": "미발표",
+      "forecast": "—",
+      "previous": "—",
+      "status": "upcoming"
+    },
+    {
+      "name": "ISM Services New Orders",
+      "actual": "미발표",
+      "forecast": "—",
+      "previous": "55.9",
+      "status": "upcoming"
+    },
+    {
+      "name": "ISM Services Employment",
+      "actual": "미발표",
+      "forecast": "—",
+      "previous": "51.4",
+      "status": "upcoming"
+    },
+    {
+      "name": "ISM Services PMI",
+      "actual": "미발표",
+      "forecast": "54.5",
+      "previous": "54.5",
+      "status": "upcoming"
     }
   ],
   "key_news": [
     {
-      "title": "The S&P 500 Correction Is No Surprise to Me. Here's Why I'm Not Worried About Wh",
-      "body": "Stock market history shows that corrections and crashes are common -- and recoveries can happen faster than you might think.",
+      "title": "Rocket Companies stock jumps on mortgage giant's looming addition to the S&P 500",
+      "body": "Rocket Companies stock rallied Wednesday on news that the mortgage giant will join the S&P 500 on Friday.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "This Wall Street Bank Just Declared an End to the Stock Market Correction, and I",
-      "body": "This banker sees the market gaining nearly 10% in December.",
+      "title": "Why Did Coherent Stock Move?",
+      "body": "Shares of Coherent rose 9.6% on Tuesday, December 1. The S&P 500 gained 0.8% that day. The company put out no earnings report or SEC filing around the move. The reason sits in its group, because all 1",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "AI Stocks Flash 3 Red Flags, Deutsche Bank Warns — ‘Dean Of Valuation’ Sees ‘Rel",
-      "body": "AI is entering its fifth year since ChatGPT’s debut. Across seven earlier tech booms, stocks’ lead over the market peaked a median of 5.42 years after takeoff.",
+      "title": "RKT Stock Eyes Third Straight Week Of Gains On Upcoming S&P 500 Inclusion",
+      "body": "S&P Dow Jones Indices said on Tuesday that Rocket Companies will replace Bio-Techne in the S&P 500 effective prior to the opening of trading on Friday.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     }
