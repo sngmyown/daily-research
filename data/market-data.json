@@ -1,14 +1,13 @@
 {
-  "updated_at": "2026-12-03 02:14 KST",
+  "updated_at": "2026-12-04 06:20 KST",
   "metrics": {
     "us10y": {
-      "value": 5.068,
-      "prev_day": 5.054,
+      "value": 5.076,
+      "prev_day": 5.076,
       "prev_week": 4.848,
-      "prev_month": 4.894,
-      "prev_year": 4.086,
+      "prev_month": 4.952,
+      "prev_year": 4.057,
       "history": [
-        5.121,
         5.103,
         5.066,
         5.052,
@@ -19,18 +18,18 @@
         4.936,
         4.923,
         5.054,
-        5.068
+        5.076,
+        5.076
       ],
-      "note": "5.07% — 고금리 / Gold 불리"
+      "note": "5.08% — 고금리 / Gold 불리"
     },
     "dxy": {
-      "value": 104.874,
-      "prev_day": 104.72,
+      "value": 105.062,
+      "prev_day": 104.84,
       "prev_week": 103.67,
-      "prev_month": 101.75,
-      "prev_year": 99.36,
+      "prev_month": 101.87,
+      "prev_year": 98.85,
       "history": [
-        103.55,
         103.49,
         103.86,
         103.9,
@@ -41,18 +40,18 @@
         104.01,
         104.39,
         104.72,
-        104.874
+        104.84,
+        105.062
       ],
-      "note": "104.87 — 달러 강세 / 신흥국 부담"
+      "note": "105.06 — 달러 강세 / 신흥국 부담"
     },
     "wti": {
-      "value": 86.57,
-      "prev_day": 86.41,
+      "value": 84.26,
+      "prev_day": 86.99,
       "prev_week": 83.68,
-      "prev_month": 96.46,
-      "prev_year": 58.64,
+      "prev_month": 96.09,
+      "prev_year": 58.95,
       "history": [
-        85.72,
         86.01,
         83.26,
         83.21,
@@ -63,18 +62,18 @@
         83.08,
         82.4,
         86.41,
-        86.57
+        86.99,
+        84.26
       ],
-      "note": "$86.57 — 정상 범위 상단"
+      "note": "$84.26 — 적정 범위 (70~85)"
     },
     "gold": {
-      "value": 3668.7,
-      "prev_day": 3627.7,
+      "value": 3765.7,
+      "prev_day": 3679.5,
       "prev_week": 3535.8,
-      "prev_month": 3969.6001,
-      "prev_year": 4220.7998,
+      "prev_month": 3940.3999,
+      "prev_year": 4232.5,
       "history": [
-        3853.0,
         3864.2,
         3741.8999,
         3685.5,
@@ -85,85 +84,72 @@
         3639.6001,
         3665.8,
         3627.7,
-        3668.7
+        3679.5,
+        3765.7
       ],
-      "note": "$3,669 — US10Y·DXY 하락 시 강세"
+      "note": "$3,766 — US10Y·DXY 하락 시 강세"
     }
   },
   "economic_announcements": [
     {
-      "name": "Jobless Claims 4-week Average",
+      "name": "Nonfarm Payrolls Private",
+      "actual": "미발표",
+      "forecast": "86",
+      "previous": "159",
+      "status": "upcoming"
+    },
+    {
+      "name": "U6 Unemployment Rate",
       "actual": "미발표",
       "forecast": "—",
-      "previous": "196",
+      "previous": "7.9",
       "status": "upcoming"
     },
     {
-      "name": "Initial Jobless Claims",
+      "name": "Unemployment Rate",
       "actual": "미발표",
-      "forecast": "195",
-      "previous": "189",
+      "forecast": "4.1",
+      "previous": "4.1",
       "status": "upcoming"
     },
     {
-      "name": "Continuing Jobless Claims",
-      "actual": "미발표",
-      "forecast": "1720",
-      "previous": "1697",
-      "status": "upcoming"
-    },
-    {
-      "name": "S&P Global Services PMI Final",
+      "name": "Michigan Inflation Expectations Prel",
       "actual": "미발표",
       "forecast": "—",
-      "previous": "—",
+      "previous": "4.3",
       "status": "upcoming"
     },
     {
-      "name": "S&P Global Composite PMI Final",
+      "name": "Michigan 5 Year Inflation Expectations P",
       "actual": "미발표",
       "forecast": "—",
-      "previous": "—",
+      "previous": "3.4",
       "status": "upcoming"
     },
     {
-      "name": "ISM Services New Orders",
+      "name": "United States-NY Fed Consumer Expectatio",
       "actual": "미발표",
       "forecast": "—",
-      "previous": "55.9",
-      "status": "upcoming"
-    },
-    {
-      "name": "ISM Services Employment",
-      "actual": "미발표",
-      "forecast": "—",
-      "previous": "51.4",
-      "status": "upcoming"
-    },
-    {
-      "name": "ISM Services PMI",
-      "actual": "미발표",
-      "forecast": "54.5",
-      "previous": "54.5",
+      "previous": "3.9",
       "status": "upcoming"
     }
   ],
   "key_news": [
     {
-      "title": "Rocket Companies stock jumps on mortgage giant's looming addition to the S&P 500",
-      "body": "Rocket Companies stock rallied Wednesday on news that the mortgage giant will join the S&P 500 on Friday.",
+      "title": "Stock Market Sell-Off: 1 Unstoppable S&P 500 Stock Down 60% to Buy Before the En",
+      "body": "Axon's software customers keep spending more, and its move into drones is a bet on a market it already serves. After the sell-off, the stock's valuation finally asks less of it.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "Why Did Coherent Stock Move?",
-      "body": "Shares of Coherent rose 9.6% on Tuesday, December 1. The S&P 500 gained 0.8% that day. The company put out no earnings report or SEC filing around the move. The reason sits in its group, because all 1",
+      "title": "A Few Tech Stocks Are Winning in the Encryption Warning Aftermath",
+      "body": "It's a stock picker's market and investors are on the hunt for winners after U.S. government warnings about encryption risks.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "RKT Stock Eyes Third Straight Week Of Gains On Upcoming S&P 500 Inclusion",
-      "body": "S&P Dow Jones Indices said on Tuesday that Rocket Companies will replace Bio-Techne in the S&P 500 effective prior to the opening of trading on Friday.",
+      "title": "Nvidia's Huang Faced a Grilling in Congress. Stocks Were Mixed.",
+      "body": "The markets are also looking at the possibility that Tesla and SpaceX will announce a merger before the end of the year.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     }
