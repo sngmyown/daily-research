@@ -1,14 +1,13 @@
 {
-  "updated_at": "2026-12-04 19:55 KST",
+  "updated_at": "2026-12-05 12:20 KST",
   "metrics": {
     "us10y": {
-      "value": 5.076,
+      "value": 5.022,
       "prev_day": 5.076,
-      "prev_week": 4.848,
-      "prev_month": 4.952,
-      "prev_year": 4.057,
+      "prev_week": 4.936,
+      "prev_month": 4.894,
+      "prev_year": 4.108,
       "history": [
-        5.103,
         5.066,
         5.052,
         4.912,
@@ -19,12 +18,13 @@
         4.923,
         5.054,
         5.076,
-        5.076
+        5.076,
+        5.022
       ],
-      "note": "5.08% — 고금리 / Gold 불리"
+      "note": "5.02% — 고금리 / Gold 불리"
     },
     "dxy": {
-      "value": 105.284,
+      "value": 104.945,
       "prev_day": 105.04,
       "prev_week": 104.01,
       "prev_month": 101.51,
@@ -41,12 +41,12 @@
         104.72,
         104.84,
         105.04,
-        105.284
+        104.945
       ],
-      "note": "105.28 — 달러 강세 / 신흥국 부담"
+      "note": "104.94 — 달러 강세 / 신흥국 부담"
     },
     "wti": {
-      "value": 82.65,
+      "value": 83.07,
       "prev_day": 84.36,
       "prev_week": 83.08,
       "prev_month": 88.12,
@@ -63,12 +63,12 @@
         86.41,
         86.99,
         84.36,
-        82.65
+        83.07
       ],
-      "note": "$82.65 — 적정 범위 (70~85)"
+      "note": "$83.07 — 적정 범위 (70~85)"
     },
     "gold": {
-      "value": 3665.6001,
+      "value": 3820.1001,
       "prev_day": 3770.8999,
       "prev_week": 3639.6001,
       "prev_month": 4073.0,
@@ -85,71 +85,50 @@
         3627.7,
         3679.5,
         3770.8999,
-        3665.6001
+        3820.1001
       ],
-      "note": "$3,666 — US10Y·DXY 하락 시 강세"
+      "note": "$3,820 — US10Y·DXY 하락 시 강세"
     }
   },
   "economic_announcements": [
-    {
-      "name": "Nonfarm Payrolls Private",
-      "actual": "미발표",
-      "forecast": "86",
-      "previous": "159",
-      "status": "upcoming"
-    },
-    {
-      "name": "U6 Unemployment Rate",
-      "actual": "미발표",
-      "forecast": "—",
-      "previous": "7.9",
-      "status": "upcoming"
-    },
-    {
-      "name": "Unemployment Rate",
-      "actual": "미발표",
-      "forecast": "4.1",
-      "previous": "4.1",
-      "status": "upcoming"
-    },
-    {
-      "name": "Michigan Inflation Expectations Prel",
-      "actual": "미발표",
-      "forecast": "—",
-      "previous": "4.3",
-      "status": "upcoming"
-    },
-    {
-      "name": "Michigan 5 Year Inflation Expectations P",
-      "actual": "미발표",
-      "forecast": "—",
-      "previous": "3.4",
-      "status": "upcoming"
-    },
     {
       "name": "United States-NY Fed Consumer Expectatio",
       "actual": "미발표",
       "forecast": "—",
       "previous": "3.9",
       "status": "upcoming"
+    },
+    {
+      "name": "NFIB Business Optimism Index",
+      "actual": "미발표",
+      "forecast": "—",
+      "previous": "97.8",
+      "status": "upcoming"
+    },
+    {
+      "name": "Nonfarm Productivity QoQ Revised",
+      "actual": "미발표",
+      "forecast": "4.5",
+      "previous": "2.1",
+      "status": "upcoming"
     }
   ],
   "key_news": [
     {
-      "title": "Asian stocks slide as OpenAI revenue shortfall rekindles AI spending fears",
-      "body": "Investing.com -- Most Asian stocks fell on Friday as fresh concerns over the profitability of artificial-intelligence investments triggered renewed selling in technology shares, while a reported reven",
+      "title": "Cheniere Energy (LNG) Joins The S&P 500 Index",
+      "body": "Cheniere Energy (NYSE:LNG) is set to join the S&P 500 index, triggering benchmark rebalancing by large index-tracking funds. The index change is expected to prompt billions of US dollars in passive fl",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "Sterling today: Pound at 19-month low as risk-off lifts dollar, U.S. payrolls lo",
-      "body": "Investing.com -- Sterling traded lower on Friday while the euro also slipped, as a global risk-off wave and a firm dollar ahead of U.S. jobs data weighed on majors.",
+      "title": "Buying SPY At Once Won 38 Of 47 Dips",
+      "body": "If you're holding $1 million in cash, you're probably asking whether to buy stocks now or wait. SPY, a fund that tracks the S&P 500, sits about 5% under the record it set in early October, so prices a",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears,",
-      "body": "Fears over artificial intelligence flared following an OpenAI (OPAI.PVT) report, while investors awaited November jobs data.",
+      "title": "Cheniere Energy and Roivant Sciences to Join the S&P 500. These Stocks Are Leavi",
+      "body": "Cheniere Energy and Roivant Sciences are set to join the S&P 500 as part of the benchmark stock index’s final quarterly rebalancing of the year.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     }
