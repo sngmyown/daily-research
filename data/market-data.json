@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 12:20 KST",
+  "updated_at": "2026-12-06 11:58 KST",
   "metrics": {
     "us10y": {
       "value": 5.022,
@@ -24,7 +24,7 @@
       "note": "5.02% — 고금리 / Gold 불리"
     },
     "dxy": {
-      "value": 104.945,
+      "value": 104.9,
       "prev_day": 105.04,
       "prev_week": 104.01,
       "prev_month": 101.51,
@@ -41,12 +41,12 @@
         104.72,
         104.84,
         105.04,
-        104.945
+        104.9
       ],
-      "note": "104.94 — 달러 강세 / 신흥국 부담"
+      "note": "104.90 — 달러 강세 / 신흥국 부담"
     },
     "wti": {
-      "value": 83.07,
+      "value": 83.15,
       "prev_day": 84.36,
       "prev_week": 83.08,
       "prev_month": 88.12,
@@ -63,12 +63,12 @@
         86.41,
         86.99,
         84.36,
-        83.07
+        83.15
       ],
-      "note": "$83.07 — 적정 범위 (70~85)"
+      "note": "$83.15 — 적정 범위 (70~85)"
     },
     "gold": {
-      "value": 3820.1001,
+      "value": 3783.3,
       "prev_day": 3770.8999,
       "prev_week": 3639.6001,
       "prev_month": 4073.0,
@@ -85,9 +85,9 @@
         3627.7,
         3679.5,
         3770.8999,
-        3820.1001
+        3783.3
       ],
-      "note": "$3,820 — US10Y·DXY 하락 시 강세"
+      "note": "$3,783 — US10Y·DXY 하락 시 강세"
     }
   },
   "economic_announcements": [
@@ -111,24 +111,59 @@
       "forecast": "4.5",
       "previous": "2.1",
       "status": "upcoming"
+    },
+    {
+      "name": "Interest Rate",
+      "actual": "미발표",
+      "forecast": "4.25",
+      "previous": "—",
+      "status": "upcoming"
+    },
+    {
+      "name": "Interest Rate on Reserve Balances",
+      "actual": "미발표",
+      "forecast": "—",
+      "previous": "—",
+      "status": "upcoming"
+    },
+    {
+      "name": "Interest Rate Projection - 1st Yr",
+      "actual": "미발표",
+      "forecast": "—",
+      "previous": "4.1",
+      "status": "upcoming"
+    },
+    {
+      "name": "Interest Rate Projection - 2nd Yr",
+      "actual": "미발표",
+      "forecast": "—",
+      "previous": "3.9",
+      "status": "upcoming"
+    },
+    {
+      "name": "Interest Rate Projection - Longer",
+      "actual": "미발표",
+      "forecast": "—",
+      "previous": "3.2",
+      "status": "upcoming"
     }
   ],
   "key_news": [
     {
-      "title": "Cheniere Energy (LNG) Joins The S&P 500 Index",
-      "body": "Cheniere Energy (NYSE:LNG) is set to join the S&P 500 index, triggering benchmark rebalancing by large index-tracking funds. The index change is expected to prompt billions of US dollars in passive fl",
+      "title": "PepsiCo Stock Lagged the S&P 500 in 2026. Here's Why I'd Buy It Before the Year ",
+      "body": "The fat dividend is one attraction, and the stock's valuation is another.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "Buying SPY At Once Won 38 Of 47 Dips",
-      "body": "If you're holding $1 million in cash, you're probably asking whether to buy stocks now or wait. SPY, a fund that tracks the S&P 500, sits about 5% under the record it set in early October, so prices a",
+      "title": "Should You Sell Before a 2027 Correction? 'Big Short' Investor Steve Eisman Says",
+      "body": "Quick Read \"Big Short\" investor Steve Eisman sees a stock market correction coming in 2027, but says investors shouldn’t try to time the downturn. His advice? Keep buying and stay invested. Even if th",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "Cheniere Energy and Roivant Sciences to Join the S&P 500. These Stocks Are Leavi",
-      "body": "Cheniere Energy and Roivant Sciences are set to join the S&P 500 as part of the benchmark stock index’s final quarterly rebalancing of the year.",
+      "title": "Prediction: This Consumer Stock Will Beat the S&P 500 Through 2030. Here's Why I",
+      "body": "Investors have been pricing in the worst-case scenario while ignoring the bigger bullish picture and forgetting that most of the recent sociopolitical rhetoric is just noise.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     }
