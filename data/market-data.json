@@ -1,14 +1,13 @@
 {
-  "updated_at": "2026-12-07 11:59 KST",
+  "updated_at": "2026-12-08 16:25 KST",
   "metrics": {
     "us10y": {
-      "value": 5.022,
-      "prev_day": 5.076,
-      "prev_week": 4.936,
-      "prev_month": 4.894,
-      "prev_year": 4.108,
+      "value": 5.004,
+      "prev_day": 5.022,
+      "prev_week": 4.923,
+      "prev_month": 4.859,
+      "prev_year": 4.172,
       "history": [
-        5.066,
         5.052,
         4.912,
         4.918,
@@ -19,18 +18,18 @@
         5.054,
         5.076,
         5.076,
-        5.022
+        5.022,
+        5.004
       ],
-      "note": "5.02% — 고금리 / Gold 불리"
+      "note": "5.00% — 고금리 / Gold 불리"
     },
     "dxy": {
-      "value": 105.039,
-      "prev_day": 104.9,
-      "prev_week": 104.39,
-      "prev_month": 102.3,
+      "value": 104.647,
+      "prev_day": 104.64,
+      "prev_week": 104.72,
+      "prev_month": 101.65,
       "prev_year": 99.09,
       "history": [
-        103.9,
         103.81,
         104.32,
         103.81,
@@ -41,18 +40,18 @@
         104.84,
         105.04,
         104.9,
-        105.039
+        104.64,
+        104.647
       ],
-      "note": "105.04 — 달러 강세 / 신흥국 부담"
+      "note": "104.65 — 달러 강세 / 신흥국 부담"
     },
     "wti": {
-      "value": 84.18,
-      "prev_day": 83.15,
-      "prev_week": 82.4,
-      "prev_month": 90.83,
+      "value": 81.2,
+      "prev_day": 81.59,
+      "prev_week": 86.41,
+      "prev_month": 86.85,
       "prev_year": 58.88,
       "history": [
-        83.21,
         83.98,
         80.17,
         82.05,
@@ -63,18 +62,18 @@
         86.99,
         84.36,
         83.15,
-        84.18
+        81.59,
+        81.2
       ],
-      "note": "$84.18 — 적정 범위 (70~85)"
+      "note": "$81.20 — 적정 범위 (70~85)"
     },
     "gold": {
-      "value": 3795.0,
-      "prev_day": 3783.3,
-      "prev_week": 3665.8,
-      "prev_month": 4074.8999,
+      "value": 3810.8,
+      "prev_day": 3784.8,
+      "prev_week": 3627.7,
+      "prev_month": 4114.5,
       "prev_year": 4217.7002,
       "history": [
-        3685.5,
         3515.3999,
         3651.3999,
         3561.8999,
@@ -85,19 +84,13 @@
         3679.5,
         3770.8999,
         3783.3,
-        3795.0
+        3784.8,
+        3810.8
       ],
-      "note": "$3,795 — US10Y·DXY 하락 시 강세"
+      "note": "$3,811 — US10Y·DXY 하락 시 강세"
     }
   },
   "economic_announcements": [
-    {
-      "name": "United States-NY Fed Consumer Expectatio",
-      "actual": "미발표",
-      "forecast": "—",
-      "previous": "3.9",
-      "status": "upcoming"
-    },
     {
       "name": "NFIB Business Optimism Index",
       "actual": "미발표",
@@ -146,24 +139,31 @@
       "forecast": "—",
       "previous": "3.2",
       "status": "upcoming"
+    },
+    {
+      "name": "Interest Rate Projection - Current",
+      "actual": "미발표",
+      "forecast": "—",
+      "previous": "4.1",
+      "status": "upcoming"
     }
   ],
   "key_news": [
     {
-      "title": "Dow Jones Futures Fall As 23-Hour Stock Market Trading Begins; Nvidia In Focus",
-      "body": "Futures fell with 23-hour stock market trading about to start. Nvidia remains in focus after missing a 10-Q filing deadline.",
+      "title": "Why one Nvidia bull keeps less tech than the S&P 500",
+      "body": "George Seay, founder and chairman of Annandale Capital, explains why he is buying select AI stocks while putting a greater share of his portfolio into energy.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "Despite Recent Turmoil, the S&P 500 Is Still on Track for an \"Average\" Return in",
-      "body": "Even average S&P 500 returns can make investors rich.",
+      "title": "U.S. stock futures turn higher on AI, chips recovery; Fed in focus",
+      "body": "Investing.com-- U.S. stock index futures rose further in early trade on Tuesday, aided by a recovery in AI and chipmaking stocks from recent losses, although gains were limited by anticipation of a Fe",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "U.S. stock index futures fall as markets weigh rate hike risks, Nvidia relief",
-      "body": "Investing.com-- U.S. stock index futures turned lower on Sunday evening as markets grappled with a deepening probe into Nvidia and growing caution over an upcoming interest rate hike by the Federal Re",
+      "title": "Jim Cramer Says the Stocks You Never Buy Can Be Among Your Biggest Investing Mis",
+      "body": "Every investor tracks the stock that tanked, but no brokerage statement records the winner you talked yourself out of. Cramer says that invisible loss can rival the visible one, and your age decides w",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     }
