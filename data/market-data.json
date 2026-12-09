@@ -1,14 +1,13 @@
 {
-  "updated_at": "2026-12-08 16:25 KST",
+  "updated_at": "2026-12-09 15:27 KST",
   "metrics": {
     "us10y": {
       "value": 5.004,
-      "prev_day": 5.022,
-      "prev_week": 4.923,
-      "prev_month": 4.859,
+      "prev_day": 5.004,
+      "prev_week": 5.054,
+      "prev_month": 4.864,
       "prev_year": 4.172,
       "history": [
-        5.052,
         4.912,
         4.918,
         4.904,
@@ -19,18 +18,18 @@
         5.076,
         5.076,
         5.022,
+        5.004,
         5.004
       ],
       "note": "5.00% — 고금리 / Gold 불리"
     },
     "dxy": {
-      "value": 104.647,
-      "prev_day": 104.64,
-      "prev_week": 104.72,
+      "value": 104.752,
+      "prev_day": 104.74,
+      "prev_week": 104.84,
       "prev_month": 101.65,
-      "prev_year": 99.09,
+      "prev_year": 99.22,
       "history": [
-        103.81,
         104.32,
         103.81,
         103.67,
@@ -41,18 +40,18 @@
         105.04,
         104.9,
         104.64,
-        104.647
+        104.74,
+        104.752
       ],
-      "note": "104.65 — 달러 강세 / 신흥국 부담"
+      "note": "104.75 — 달러 강세 / 신흥국 부담"
     },
     "wti": {
-      "value": 81.2,
-      "prev_day": 81.59,
-      "prev_week": 86.41,
+      "value": 82.13,
+      "prev_day": 82.29,
+      "prev_week": 86.99,
       "prev_month": 86.85,
-      "prev_year": 58.88,
+      "prev_year": 58.25,
       "history": [
-        83.98,
         80.17,
         82.05,
         83.68,
@@ -63,18 +62,18 @@
         84.36,
         83.15,
         81.59,
-        81.2
+        82.29,
+        82.13
       ],
-      "note": "$81.20 — 적정 범위 (70~85)"
+      "note": "$82.13 — 적정 범위 (70~85)"
     },
     "gold": {
-      "value": 3810.8,
-      "prev_day": 3784.8,
-      "prev_week": 3627.7,
+      "value": 3779.7,
+      "prev_day": 3797.1001,
+      "prev_week": 3679.5,
       "prev_month": 4114.5,
-      "prev_year": 4217.7002,
+      "prev_year": 4236.2002,
       "history": [
-        3515.3999,
         3651.3999,
         3561.8999,
         3535.8,
@@ -85,26 +84,13 @@
         3770.8999,
         3783.3,
         3784.8,
-        3810.8
+        3797.1001,
+        3779.7
       ],
-      "note": "$3,811 — US10Y·DXY 하락 시 강세"
+      "note": "$3,780 — US10Y·DXY 하락 시 강세"
     }
   },
   "economic_announcements": [
-    {
-      "name": "NFIB Business Optimism Index",
-      "actual": "미발표",
-      "forecast": "—",
-      "previous": "97.8",
-      "status": "upcoming"
-    },
-    {
-      "name": "Nonfarm Productivity QoQ Revised",
-      "actual": "미발표",
-      "forecast": "4.5",
-      "previous": "2.1",
-      "status": "upcoming"
-    },
     {
       "name": "Interest Rate",
       "actual": "미발표",
@@ -146,24 +132,38 @@
       "forecast": "—",
       "previous": "4.1",
       "status": "upcoming"
+    },
+    {
+      "name": "Interest Rate Projection - 3rd Yr",
+      "actual": "미발표",
+      "forecast": "—",
+      "previous": "3.6",
+      "status": "upcoming"
+    },
+    {
+      "name": "Core Inflation Rate MoM",
+      "actual": "미발표",
+      "forecast": "0.2",
+      "previous": "0.3",
+      "status": "upcoming"
     }
   ],
   "key_news": [
     {
-      "title": "Why one Nvidia bull keeps less tech than the S&P 500",
-      "body": "George Seay, founder and chairman of Annandale Capital, explains why he is buying select AI stocks while putting a greater share of his portfolio into energy.",
+      "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and ",
+      "body": "The Shiller P/E ratio is flashing a rare warning, but the smartest move for investors may not be what history initially suggests.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "U.S. stock futures turn higher on AI, chips recovery; Fed in focus",
-      "body": "Investing.com-- U.S. stock index futures rose further in early trade on Tuesday, aided by a recovery in AI and chipmaking stocks from recent losses, although gains were limited by anticipation of a Fe",
+      "title": "Kevin Warsh’s Longtime Partner Stanley Druckenmiller Said Paul Volcker’s Rate Hi",
+      "body": "The Federal Reserve is expected to raise rates Wednesday, days after a report of job losses. It has done that twice in 94 rate hikes since 1982. Stanley Druckenmiller, Fed Chair Kevin Warsh's longtime",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "Jim Cramer Says the Stocks You Never Buy Can Be Among Your Biggest Investing Mis",
-      "body": "Every investor tracks the stock that tanked, but no brokerage statement records the winner you talked yourself out of. Cramer says that invisible loss can rival the visible one, and your age decides w",
+      "title": "59% of Stocks Now Beat the S&P 500. Is Mag7 Dominance Over?",
+      "body": "S&P 500 breadth turns positive as 59% of stocks beat the index. See why 1973 and 2000 complicate the signal.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     }
