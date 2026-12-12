@@ -1,14 +1,13 @@
 {
-  "updated_at": "2026-12-11 20:23 KST",
+  "updated_at": "2026-12-12 20:42 KST",
   "metrics": {
     "us10y": {
-      "value": 4.929,
-      "prev_day": 4.937,
-      "prev_week": 5.076,
-      "prev_month": 4.983,
-      "prev_year": 4.164,
+      "value": 4.883,
+      "prev_day": 4.929,
+      "prev_week": 5.022,
+      "prev_month": 4.998,
+      "prev_year": 4.141,
       "history": [
-        4.904,
         4.848,
         4.936,
         4.923,
@@ -19,12 +18,13 @@
         5.004,
         5.004,
         4.937,
-        4.929
+        4.929,
+        4.883
       ],
-      "note": "4.93% — 금리 부담 구간"
+      "note": "4.88% — 금리 부담 구간"
     },
     "dxy": {
-      "value": 105.139,
+      "value": 105.51,
       "prev_day": 105.67,
       "prev_week": 104.9,
       "prev_month": 102.91,
@@ -41,12 +41,12 @@
         104.74,
         104.65,
         105.67,
-        105.139
+        105.51
       ],
-      "note": "105.14 — 달러 강세 / 신흥국 부담"
+      "note": "105.51 — 달러 강세 / 신흥국 부담"
     },
     "wti": {
-      "value": 77.33,
+      "value": 77.2,
       "prev_day": 81.91,
       "prev_week": 83.15,
       "prev_month": 86.53,
@@ -63,12 +63,12 @@
         82.29,
         82.01,
         81.91,
-        77.33
+        77.2
       ],
-      "note": "$77.33 — 적정 범위 (70~85)"
+      "note": "$77.20 — 적정 범위 (70~85)"
     },
     "gold": {
-      "value": 3756.0,
+      "value": 3743.7,
       "prev_day": 3745.8,
       "prev_week": 3783.3,
       "prev_month": 4000.5,
@@ -85,9 +85,9 @@
         3797.1001,
         3801.8,
         3745.8,
-        3756.0
+        3743.7
       ],
-      "note": "$3,756 — US10Y·DXY 하락 시 강세"
+      "note": "$3,744 — US10Y·DXY 하락 시 강세"
     }
   },
   "economic_announcements": [
@@ -150,20 +150,20 @@
   ],
   "key_news": [
     {
-      "title": "The Fed just hiked into stocks' worst December start since 1980: Chart of the Da",
-      "body": "The last three December Fed hikes that came with a rough start all ended the month lower and the year higher.",
+      "title": "European stocks risk lagging U.S. equities in 2027 as AI trade recovers",
+      "body": "Investing.com -- BlackRock, State Street Investment Management and Pictet Asset Management expect a recovery in artificial intelligence investments to favor U.S. and emerging market equities over Euro",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "Stock Futures Fall As AI Spending Concerns Rattle Markets — PANW, ORCL, GME, RBL",
-      "body": "Oil futures tumbled as hopes of easing tensions in the Iran conflict reduced concerns over supply disruptions.",
+      "title": "3 High-Yield 'Dogs of the S&P 500' Paying Over 5% Entering 2027: Which Dividends",
+      "body": "Are these monster yields sustainable?",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "Prediction: This S&P 500 ETF Will Outperform the S&P 500 Over the Next Decade. H",
-      "body": "Owning the same 500 stocks differently could produce better returns over the next 10 years.",
+      "title": "These 3 Funds (VDC, VB, and VYM) Could Be the Antidote to Another AI Stock Sell-",
+      "body": "If you want to put money into different parts of the economy away from the AI industry, consumer staples, small caps, and high-yield dividend value stocks could fit the bill.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     }
