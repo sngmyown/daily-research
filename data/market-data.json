@@ -1,14 +1,13 @@
 {
-  "updated_at": "2026-12-17 11:02 KST",
+  "updated_at": "2026-12-18 10:13 KST",
   "metrics": {
     "us10y": {
-      "value": 4.895,
-      "prev_day": 4.839,
-      "prev_week": 4.937,
-      "prev_month": 5.121,
-      "prev_year": 4.149,
+      "value": 4.971,
+      "prev_day": 4.895,
+      "prev_week": 4.929,
+      "prev_month": 5.103,
+      "prev_year": 4.151,
       "history": [
-        5.054,
         5.076,
         5.076,
         5.022,
@@ -19,18 +18,18 @@
         4.883,
         4.859,
         4.839,
-        4.895
+        4.895,
+        4.971
       ],
-      "note": "4.89% — 금리 부담 구간"
+      "note": "4.97% — 금리 부담 구간"
     },
     "dxy": {
-      "value": 106.511,
-      "prev_day": 105.72,
-      "prev_week": 105.67,
-      "prev_month": 103.49,
-      "prev_year": 98.37,
+      "value": 105.985,
+      "prev_day": 106.62,
+      "prev_week": 105.51,
+      "prev_month": 103.86,
+      "prev_year": 98.43,
       "history": [
-        104.72,
         104.84,
         105.04,
         104.9,
@@ -41,16 +40,17 @@
         105.51,
         105.92,
         105.72,
-        106.511
+        106.62,
+        105.985
       ],
-      "note": "106.51 — 달러 강세 / 신흥국 부담"
+      "note": "105.98 — 달러 강세 / 신흥국 부담"
     },
     "wti": {
-      "value": 79.18,
+      "value": 80.56,
       "prev_day": 78.34,
-      "prev_week": 81.91,
-      "prev_month": 86.01,
-      "prev_year": 55.94,
+      "prev_week": 77.2,
+      "prev_month": 83.26,
+      "prev_year": 56.15,
       "history": [
         86.99,
         84.36,
@@ -63,16 +63,16 @@
         77.52,
         76.08,
         78.34,
-        79.18
+        80.56
       ],
-      "note": "$79.18 — 적정 범위 (70~85)"
+      "note": "$80.56 — 적정 범위 (70~85)"
     },
     "gold": {
-      "value": 3688.5,
+      "value": 3715.3,
       "prev_day": 3638.8,
-      "prev_week": 3745.8,
-      "prev_month": 3864.2,
-      "prev_year": 4373.8999,
+      "prev_week": 3743.7,
+      "prev_month": 3741.8999,
+      "prev_year": 4364.5,
       "history": [
         3679.5,
         3770.8999,
@@ -85,85 +85,50 @@
         3689.6001,
         3738.1001,
         3638.8,
-        3688.5
+        3715.3
       ],
-      "note": "$3,688 — US10Y·DXY 하락 시 강세"
+      "note": "$3,715 — US10Y·DXY 하락 시 강세"
     }
   },
   "economic_announcements": [
     {
-      "name": "Housing Starts",
-      "actual": "미발표",
-      "forecast": "1.254",
-      "previous": "1.309",
-      "status": "upcoming"
-    },
-    {
-      "name": "Housing Starts MoM",
+      "name": "Michigan Inflation Expectations Final",
       "actual": "미발표",
       "forecast": "—",
-      "previous": "9.9",
+      "previous": "3.7",
       "status": "upcoming"
     },
     {
-      "name": "Philly Fed Business Conditions",
+      "name": "Michigan 5 Year Inflation Expectations F",
       "actual": "미발표",
       "forecast": "—",
-      "previous": "33.6",
+      "previous": "3.3",
       "status": "upcoming"
     },
     {
-      "name": "Philly Fed CAPEX Index",
+      "name": "Chicago Fed National Activity Index",
       "actual": "미발표",
       "forecast": "—",
-      "previous": "18.9",
-      "status": "upcoming"
-    },
-    {
-      "name": "Philadelphia Fed Manufacturing Index",
-      "actual": "미발표",
-      "forecast": "12",
-      "previous": "6.3",
-      "status": "upcoming"
-    },
-    {
-      "name": "Philly Fed Employment",
-      "actual": "미발표",
-      "forecast": "—",
-      "previous": "11.6",
-      "status": "upcoming"
-    },
-    {
-      "name": "Philly Fed New Orders",
-      "actual": "미발표",
-      "forecast": "—",
-      "previous": "-0.4",
-      "status": "upcoming"
-    },
-    {
-      "name": "Philly Fed Prices Paid",
-      "actual": "미발표",
-      "forecast": "—",
-      "previous": "58.2",
+      "previous": "-0.06",
       "status": "upcoming"
     }
   ],
   "key_news": [
     {
-      "title": "4 Financial Stocks to Buy That Are Up More Than 10% Since the Stock Market Peake",
-      "body": "Investors have been diving into top sector names in a flight to stability.",
+      "title": "Why Wolfspeed Stock Is Up Today",
+      "body": "Micron agreed to a major deal.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "‘The Second Fat Pitch Is Here,’ Morgan Stanley’s Mike Wilson Just Said, and the ",
-      "body": "Morgan Stanley's Mike Wilson said \"the second fat pitch is here\" on Monday. On Tuesday the S&P 500 closed below its November low. Here's what the 21 earlier breaks since 1950 did to $600,000.",
+      "title": "Market Volatility Is Accelerating as the Year Nears a Close. 3 Consumer Stocks T",
+      "body": "When the market gets jumpy, I'd rather own the companies behind breakfast cereal, Oreos, and a cold Dr Pepper, and here's why three of them have earned that trust before.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "U.S. stock futures upbeat after tech rebound boosts Wall St",
-      "body": "Investing.com-- U.S. stock index futures rose on Wednesday evening after a sharp rebound in artificial intelligence stocks helped lift Wall Street from near eight-month lows.",
+      "title": "T. Rowe Price (TROW) Ascends But Remains Behind Market: Some Facts to Note",
+      "body": "T. Rowe Price (TROW) concluded the recent trading session at $94.05, signifying a +2.12% move from its prior day's close.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     }
