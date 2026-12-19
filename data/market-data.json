@@ -1,14 +1,13 @@
 {
-  "updated_at": "2026-12-18 10:13 KST",
+  "updated_at": "2026-12-19 10:00 KST",
   "metrics": {
     "us10y": {
-      "value": 4.971,
-      "prev_day": 4.895,
-      "prev_week": 4.929,
-      "prev_month": 5.103,
-      "prev_year": 4.151,
+      "value": 4.979,
+      "prev_day": 4.971,
+      "prev_week": 4.883,
+      "prev_month": 5.066,
+      "prev_year": 4.116,
       "history": [
-        5.076,
         5.076,
         5.022,
         5.004,
@@ -19,18 +18,18 @@
         4.859,
         4.839,
         4.895,
-        4.971
+        4.971,
+        4.979
       ],
-      "note": "4.97% — 금리 부담 구간"
+      "note": "4.98% — 금리 부담 구간"
     },
     "dxy": {
-      "value": 105.985,
-      "prev_day": 106.62,
+      "value": 106.441,
+      "prev_day": 106.05,
       "prev_week": 105.51,
       "prev_month": 103.86,
       "prev_year": 98.43,
       "history": [
-        104.84,
         105.04,
         104.9,
         104.64,
@@ -41,18 +40,18 @@
         105.92,
         105.72,
         106.62,
-        105.985
+        106.05,
+        106.441
       ],
-      "note": "105.98 — 달러 강세 / 신흥국 부담"
+      "note": "106.44 — 달러 강세 / 신흥국 부담"
     },
     "wti": {
-      "value": 80.56,
-      "prev_day": 78.34,
+      "value": 81.05,
+      "prev_day": 81.51,
       "prev_week": 77.2,
       "prev_month": 83.26,
       "prev_year": 56.15,
       "history": [
-        86.99,
         84.36,
         83.15,
         81.59,
@@ -63,18 +62,18 @@
         77.52,
         76.08,
         78.34,
-        80.56
+        81.51,
+        81.05
       ],
-      "note": "$80.56 — 적정 범위 (70~85)"
+      "note": "$81.05 — 적정 범위 (70~85)"
     },
     "gold": {
-      "value": 3715.3,
-      "prev_day": 3638.8,
+      "value": 3675.1001,
+      "prev_day": 3734.6001,
       "prev_week": 3743.7,
       "prev_month": 3741.8999,
       "prev_year": 4364.5,
       "history": [
-        3679.5,
         3770.8999,
         3783.3,
         3784.8,
@@ -85,50 +84,58 @@
         3689.6001,
         3738.1001,
         3638.8,
-        3715.3
+        3734.6001,
+        3675.1001
       ],
-      "note": "$3,715 — US10Y·DXY 하락 시 강세"
+      "note": "$3,675 — US10Y·DXY 하락 시 강세"
     }
   },
   "economic_announcements": [
-    {
-      "name": "Michigan Inflation Expectations Final",
-      "actual": "미발표",
-      "forecast": "—",
-      "previous": "3.7",
-      "status": "upcoming"
-    },
-    {
-      "name": "Michigan 5 Year Inflation Expectations F",
-      "actual": "미발표",
-      "forecast": "—",
-      "previous": "3.3",
-      "status": "upcoming"
-    },
     {
       "name": "Chicago Fed National Activity Index",
       "actual": "미발표",
       "forecast": "—",
       "previous": "-0.06",
       "status": "upcoming"
+    },
+    {
+      "name": "Richmond Fed Manufacturing Shipments Ind",
+      "actual": "미발표",
+      "forecast": "—",
+      "previous": "2",
+      "status": "upcoming"
+    },
+    {
+      "name": "Richmond Fed Composite Index",
+      "actual": "미발표",
+      "forecast": "—",
+      "previous": "3",
+      "status": "upcoming"
+    },
+    {
+      "name": "Richmond Fed Services Revenues Index",
+      "actual": "미발표",
+      "forecast": "—",
+      "previous": "-7",
+      "status": "upcoming"
     }
   ],
   "key_news": [
     {
-      "title": "Why Wolfspeed Stock Is Up Today",
-      "body": "Micron agreed to a major deal.",
+      "title": "Review & Preview: Santa’s Coming!",
+      "body": "The market was in a festive mood on Friday.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "Market Volatility Is Accelerating as the Year Nears a Close. 3 Consumer Stocks T",
-      "body": "When the market gets jumpy, I'd rather own the companies behind breakfast cereal, Oreos, and a cold Dr Pepper, and here's why three of them have earned that trust before.",
+      "title": "The Weekly Bond Spread: AI Rebound Hits Treasuries As Dollar Extends Win Streak ",
+      "body": "Renewed appetite for equities, rebounding crude prices and a global wave of central bank tightening pressured U.S. government bonds during the week ending December 18.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "T. Rowe Price (TROW) Ascends But Remains Behind Market: Some Facts to Note",
-      "body": "T. Rowe Price (TROW) concluded the recent trading session at $94.05, signifying a +2.12% move from its prior day's close.",
+      "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’",
+      "body": "Micron stock slides after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     }
