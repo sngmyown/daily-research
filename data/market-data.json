@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 10:00 KST",
+  "updated_at": "2026-12-20 09:29 KST",
   "metrics": {
     "us10y": {
       "value": 4.979,
@@ -24,7 +24,7 @@
       "note": "4.98% — 금리 부담 구간"
     },
     "dxy": {
-      "value": 106.441,
+      "value": 106.29,
       "prev_day": 106.05,
       "prev_week": 105.51,
       "prev_month": 103.86,
@@ -41,12 +41,12 @@
         105.72,
         106.62,
         106.05,
-        106.441
+        106.29
       ],
-      "note": "106.44 — 달러 강세 / 신흥국 부담"
+      "note": "106.29 — 달러 강세 / 신흥국 부담"
     },
     "wti": {
-      "value": 81.05,
+      "value": 81.25,
       "prev_day": 81.51,
       "prev_week": 77.2,
       "prev_month": 83.26,
@@ -63,12 +63,12 @@
         76.08,
         78.34,
         81.51,
-        81.05
+        81.25
       ],
-      "note": "$81.05 — 적정 범위 (70~85)"
+      "note": "$81.25 — 적정 범위 (70~85)"
     },
     "gold": {
-      "value": 3675.1001,
+      "value": 3677.8999,
       "prev_day": 3734.6001,
       "prev_week": 3743.7,
       "prev_month": 3741.8999,
@@ -85,9 +85,9 @@
         3738.1001,
         3638.8,
         3734.6001,
-        3675.1001
+        3677.8999
       ],
-      "note": "$3,675 — US10Y·DXY 하락 시 강세"
+      "note": "$3,678 — US10Y·DXY 하락 시 강세"
     }
   },
   "economic_announcements": [
@@ -118,24 +118,52 @@
       "forecast": "—",
       "previous": "-7",
       "status": "upcoming"
+    },
+    {
+      "name": "PCE Services Prices ex Energy & Housing ",
+      "actual": "미발표",
+      "forecast": "—",
+      "previous": "0.3",
+      "status": "upcoming"
+    },
+    {
+      "name": "PCE Prices ex Food, Energy & Housing MoM",
+      "actual": "미발표",
+      "forecast": "—",
+      "previous": "0.3",
+      "status": "upcoming"
+    },
+    {
+      "name": "Core PCE Price Index YoY",
+      "actual": "미발표",
+      "forecast": "3.4",
+      "previous": "3.3",
+      "status": "upcoming"
+    },
+    {
+      "name": "PCE Price Index MoM",
+      "actual": "미발표",
+      "forecast": "0.1",
+      "previous": "0.3",
+      "status": "upcoming"
     }
   ],
   "key_news": [
     {
-      "title": "Review & Preview: Santa’s Coming!",
-      "body": "The market was in a festive mood on Friday.",
+      "title": "Warren Buffett Said in 1999 That the Stock Market Was Unlikely to Repeat Its Pre",
+      "body": "Even the modest return he predicted for the next 17 years turned out to be too high.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "The Weekly Bond Spread: AI Rebound Hits Treasuries As Dollar Extends Win Streak ",
-      "body": "Renewed appetite for equities, rebounding crude prices and a global wave of central bank tightening pressured U.S. government bonds during the week ending December 18.",
+      "title": "Attractive entry point: Kevin Mahn’s 10 stocks to buy before 2027",
+      "body": "Is the S&P 500 heading to 8,000 by the end of 2027? Hennion & Walsh CIO Kevin Mahn explains why the worst of the pullback is likely over and reveals his #1 stock pick for 2027 plus 9 more names to buy",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’",
-      "body": "Micron stock slides after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
+      "title": "If the Stock Market Crashes in 2027, These Are the First 4 Stocks I'd Buy.",
+      "body": "I'm preparing for a potential crash by making a watch list of stocks I'd love to buy at lower prices.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     }
