@@ -1,14 +1,13 @@
 {
-  "updated_at": "2026-12-21 09:55 KST",
+  "updated_at": "2026-12-22 12:00 KST",
   "metrics": {
     "us10y": {
-      "value": 4.979,
-      "prev_day": 4.971,
-      "prev_week": 4.883,
-      "prev_month": 5.066,
-      "prev_year": 4.116,
+      "value": 5.01,
+      "prev_day": 4.979,
+      "prev_week": 4.859,
+      "prev_month": 4.912,
+      "prev_year": 4.169,
       "history": [
-        5.076,
         5.022,
         5.004,
         5.004,
@@ -19,18 +18,18 @@
         4.839,
         4.895,
         4.971,
-        4.979
+        4.979,
+        5.01
       ],
-      "note": "4.98% — 금리 부담 구간"
+      "note": "5.01% — 고금리 / Gold 불리"
     },
     "dxy": {
-      "value": 106.25,
-      "prev_day": 106.29,
-      "prev_week": 105.92,
-      "prev_month": 103.81,
+      "value": 106.27,
+      "prev_day": 106.16,
+      "prev_week": 105.72,
+      "prev_month": 104.32,
       "prev_year": 98.29,
       "history": [
-        104.9,
         104.64,
         104.74,
         104.65,
@@ -41,15 +40,16 @@
         106.62,
         106.05,
         106.29,
-        106.25
+        106.16,
+        106.27
       ],
-      "note": "106.25 — 달러 강세 / 신흥국 부담"
+      "note": "106.27 — 달러 강세 / 신흥국 부담"
     },
     "wti": {
-      "value": 80.93,
+      "value": 81.61,
       "prev_day": 81.25,
-      "prev_week": 77.52,
-      "prev_month": 83.98,
+      "prev_week": 76.08,
+      "prev_month": 80.17,
       "prev_year": 58.01,
       "history": [
         83.15,
@@ -63,15 +63,15 @@
         78.34,
         81.51,
         81.25,
-        80.93
+        81.61
       ],
-      "note": "$80.93 — 적정 범위 (70~85)"
+      "note": "$81.61 — 적정 범위 (70~85)"
     },
     "gold": {
-      "value": 3702.3999,
+      "value": 3628.8,
       "prev_day": 3677.8999,
-      "prev_week": 3689.6001,
-      "prev_month": 3515.3999,
+      "prev_week": 3738.1001,
+      "prev_month": 3651.3999,
       "prev_year": 4469.3999,
       "history": [
         3783.3,
@@ -85,19 +85,12 @@
         3638.8,
         3734.6001,
         3677.8999,
-        3702.3999
+        3628.8
       ],
-      "note": "$3,702 — US10Y·DXY 하락 시 강세"
+      "note": "$3,629 — US10Y·DXY 하락 시 강세"
     }
   },
   "economic_announcements": [
-    {
-      "name": "Chicago Fed National Activity Index",
-      "actual": "미발표",
-      "forecast": "—",
-      "previous": "-0.06",
-      "status": "upcoming"
-    },
     {
       "name": "Richmond Fed Manufacturing Shipments Ind",
       "actual": "미발표",
@@ -146,24 +139,31 @@
       "forecast": "0.1",
       "previous": "0.3",
       "status": "upcoming"
+    },
+    {
+      "name": "Core PCE Price Index MoM",
+      "actual": "미발표",
+      "forecast": "0.2",
+      "previous": "0.3",
+      "status": "upcoming"
     }
   ],
   "key_news": [
     {
-      "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid re",
-      "body": "Wall Street strategists are optimistic about a year-end stock market rally as investors look past Nvidia's drama and Micron's forecast, which failed to impress investors.",
+      "title": "History Says This Simple Investing Strategy Is the Best Way to Survive a Bear Ma",
+      "body": "Nobody can call the bottom, but you don't have to. A simple routine set up before the next market decline has a long record of working.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "If Another Stock Market Crash Arrives, History Says What the First Year After th",
-      "body": "Since 1950, even the weakest first year after a bottom lifted the index more than 20%.",
+      "title": "Here's What I'm Doing to Prepare for the Next Bear Market",
+      "body": "Identifying my mistakes in the last bear market is helping me to prepare to do better in the next one.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "Larry Fink’s Father Owned a Shoe Store and His Mother Taught English. Their Savi",
-      "body": "Larry Fink's father owned a shoe store and his mother taught English, and their savings were \"an order of magnitude bigger\" than their pay suggested. A 65-year-old who retired with $600,000 in 1990 an",
+      "title": "U.S. stock futures steady after Wall St rises for 4th consecutive session",
+      "body": "Investing.com-- U.S. stock futures were little changed on Monday evening after Wall Street advanced for a fourth consecutive session, with technology shares leading gains as investors looked for furth",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     }
