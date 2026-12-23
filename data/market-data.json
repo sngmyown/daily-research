@@ -1,14 +1,13 @@
 {
-  "updated_at": "2026-12-22 12:00 KST",
+  "updated_at": "2026-12-23 10:57 KST",
   "metrics": {
     "us10y": {
-      "value": 5.01,
-      "prev_day": 4.979,
-      "prev_week": 4.859,
-      "prev_month": 4.912,
+      "value": 5.011,
+      "prev_day": 5.01,
+      "prev_week": 4.839,
+      "prev_month": 4.918,
       "prev_year": 4.169,
       "history": [
-        5.022,
         5.004,
         5.004,
         4.937,
@@ -19,16 +18,17 @@
         4.895,
         4.971,
         4.979,
-        5.01
+        5.01,
+        5.011
       ],
       "note": "5.01% — 고금리 / Gold 불리"
     },
     "dxy": {
-      "value": 106.27,
+      "value": 106.162,
       "prev_day": 106.16,
-      "prev_week": 105.72,
+      "prev_week": 106.62,
       "prev_month": 104.32,
-      "prev_year": 98.29,
+      "prev_year": 97.94,
       "history": [
         104.64,
         104.74,
@@ -41,19 +41,17 @@
         106.05,
         106.29,
         106.16,
-        106.27
+        106.162
       ],
-      "note": "106.27 — 달러 강세 / 신흥국 부담"
+      "note": "106.16 — 달러 강세 / 신흥국 부담"
     },
     "wti": {
-      "value": 81.61,
-      "prev_day": 81.25,
-      "prev_week": 76.08,
+      "value": 84.19,
+      "prev_day": 84.34,
+      "prev_week": 78.34,
       "prev_month": 80.17,
-      "prev_year": 58.01,
+      "prev_year": 58.38,
       "history": [
-        83.15,
-        81.59,
         82.29,
         82.01,
         81.91,
@@ -63,19 +61,19 @@
         78.34,
         81.51,
         81.25,
-        81.61
+        81.94,
+        84.34,
+        84.19
       ],
-      "note": "$81.61 — 적정 범위 (70~85)"
+      "note": "$84.19 — 적정 범위 (70~85)"
     },
     "gold": {
-      "value": 3628.8,
-      "prev_day": 3677.8999,
-      "prev_week": 3738.1001,
+      "value": 3612.8999,
+      "prev_day": 3607.3,
+      "prev_week": 3638.8,
       "prev_month": 3651.3999,
-      "prev_year": 4469.3999,
+      "prev_year": 4505.7002,
       "history": [
-        3783.3,
-        3784.8,
         3797.1001,
         3801.8,
         3745.8,
@@ -85,33 +83,14 @@
         3638.8,
         3734.6001,
         3677.8999,
-        3628.8
+        3635.8999,
+        3607.3,
+        3612.8999
       ],
-      "note": "$3,629 — US10Y·DXY 하락 시 강세"
+      "note": "$3,613 — US10Y·DXY 하락 시 강세"
     }
   },
   "economic_announcements": [
-    {
-      "name": "Richmond Fed Manufacturing Shipments Ind",
-      "actual": "미발표",
-      "forecast": "—",
-      "previous": "2",
-      "status": "upcoming"
-    },
-    {
-      "name": "Richmond Fed Composite Index",
-      "actual": "미발표",
-      "forecast": "—",
-      "previous": "3",
-      "status": "upcoming"
-    },
-    {
-      "name": "Richmond Fed Services Revenues Index",
-      "actual": "미발표",
-      "forecast": "—",
-      "previous": "-7",
-      "status": "upcoming"
-    },
     {
       "name": "PCE Services Prices ex Energy & Housing ",
       "actual": "미발표",
@@ -146,24 +125,45 @@
       "forecast": "0.2",
       "previous": "0.3",
       "status": "upcoming"
+    },
+    {
+      "name": "PCE Price Index YoY",
+      "actual": "미발표",
+      "forecast": "3.7",
+      "previous": "3.8",
+      "status": "upcoming"
+    },
+    {
+      "name": "Core PCE Prices QoQ Final",
+      "actual": "미발표",
+      "forecast": "2.5",
+      "previous": "3.3",
+      "status": "upcoming"
+    },
+    {
+      "name": "GDP Price Index QoQ Final",
+      "actual": "미발표",
+      "forecast": "1.9",
+      "previous": "6.1",
+      "status": "upcoming"
     }
   ],
   "key_news": [
     {
-      "title": "History Says This Simple Investing Strategy Is the Best Way to Survive a Bear Ma",
-      "body": "Nobody can call the bottom, but you don't have to. A simple routine set up before the next market decline has a long record of working.",
+      "title": "Strategist picks Chevron & Pfizer for dividends as S&P risks rise",
+      "body": "Miller Tabak chief market strategist Matt Maley sees room for a deeper market pullback, even as he identifies stocks he would buy.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "Here's What I'm Doing to Prepare for the Next Bear Market",
-      "body": "Identifying my mistakes in the last bear market is helping me to prepare to do better in the next one.",
+      "title": "U.S. stock futures steady after Wall St declines on AI chip export curbs",
+      "body": "Investing.com-- U.S. stock futures were little changed Tuesday evening, after Wall Street ended lower on tighter U.S. restrictions on advanced artificial intelligence chip exports, while attention tur",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "U.S. stock futures steady after Wall St rises for 4th consecutive session",
-      "body": "Investing.com-- U.S. stock futures were little changed on Monday evening after Wall Street advanced for a fourth consecutive session, with technology shares leading gains as investors looked for furth",
+      "title": "Wall Street Expects 15% From the S&P 500 in 2027. Analysts See Double That in Th",
+      "body": "Wall Street is heading into 2027 with its optimism dented but intact. Every major strategist expects the benchmark index to finish next year higher, and in early December the big banks’ year-end targe",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     }
