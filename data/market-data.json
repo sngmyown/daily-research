@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 11:10 KST",
+  "updated_at": "2026-12-26 11:01 KST",
   "metrics": {
     "us10y": {
       "value": 5.028,
@@ -24,7 +24,7 @@
       "note": "5.03% — 고금리 / Gold 불리"
     },
     "dxy": {
-      "value": 106.064,
+      "value": 106.06,
       "prev_day": 106.37,
       "prev_week": 106.05,
       "prev_month": 103.81,
@@ -41,7 +41,7 @@
         106.16,
         106.11,
         106.37,
-        106.064
+        106.06
       ],
       "note": "106.06 — 달러 강세 / 신흥국 부담"
     },
@@ -104,24 +104,38 @@
       "forecast": "—",
       "previous": "6.74968",
       "status": "upcoming"
+    },
+    {
+      "name": "Dallas Fed Services Revenues Index",
+      "actual": "미발표",
+      "forecast": "—",
+      "previous": "4.5",
+      "status": "upcoming"
+    },
+    {
+      "name": "Dallas Fed Services Index",
+      "actual": "미발표",
+      "forecast": "—",
+      "previous": "-2.1",
+      "status": "upcoming"
     }
   ],
   "key_news": [
     {
-      "title": "Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027",
-      "body": "American investors are hopeful about the stock market and confident in their own investing choices -- but should they be?",
+      "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole",
+      "body": "Ten of eleven sectors are climbing, yet the index is sinking, and a handful of chip stocks hold the blame. Inside one popular tech fund, the real culprit may not be what most holders think they own.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As ",
-      "body": "U.S. government bonds traded in a tight band in the holiday-shortened week ending December 24, 2026, after slightly hotter-than-expected personal consumption expenditures inflation reinforced expectat",
+      "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes",
+      "body": "Wall Street's fear gauge has collapsed at a pace not seen on weekly closes in 36 years, and history says stocks usually rally afterward. A few overlooked cases tell a darker story, and a January test ",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "Rithm (RITM) Exceeds Market Returns: Some Facts to Consider",
-      "body": "Rithm (RITM) closed the most recent trading day at $8.73, moving +1.39% from the previous trading session.",
+      "title": "Three of 2025’s Best S&P 500 Stocks Doubled Again in 2026",
+      "body": "Micron, Western Digital and Seagate doubled again while most of last year's winners kept climbing, yet buyers from June are sitting on steep losses. The profits behind these runs hinge on one fragile ",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     }
