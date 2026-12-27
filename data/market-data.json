@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 11:01 KST",
+  "updated_at": "2026-12-27 10:11 KST",
   "metrics": {
     "us10y": {
       "value": 5.028,
@@ -118,24 +118,31 @@
       "forecast": "—",
       "previous": "-2.1",
       "status": "upcoming"
+    },
+    {
+      "name": "Chicago PMI",
+      "actual": "미발표",
+      "forecast": "55.9",
+      "previous": "57.4",
+      "status": "upcoming"
     }
   ],
   "key_news": [
     {
-      "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole",
-      "body": "Ten of eleven sectors are climbing, yet the index is sinking, and a handful of chip stocks hold the blame. Inside one popular tech fund, the real culprit may not be what most holders think they own.",
+      "title": "If a Recession Is Coming, History Says This Is the Single Best Investing Move to",
+      "body": "Recessions usually come with bear markets, and the best thing to do is to prepare for both in advance.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes",
-      "body": "Wall Street's fear gauge has collapsed at a pace not seen on weekly closes in 36 years, and history says stocks usually rally afterward. A few overlooked cases tell a darker story, and a January test ",
+      "title": "Prediction: A Bear Market Is Coming. Here's What 100 Years of Market History Say",
+      "body": "There’s a case for welcoming the next bear market.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "Three of 2025’s Best S&P 500 Stocks Doubled Again in 2026",
-      "body": "Micron, Western Digital and Seagate doubled again while most of last year's winners kept climbing, yet buyers from June are sitting on steep losses. The profits behind these runs hinge on one fragile ",
+      "title": "Regional Bank Stocks Just Hit Their Weakest Point vs. the S&P 500 in KRE’s 20-Ye",
+      "body": "Bank profits are climbing and loans are growing at the fastest pace in years, yet regional bank shares keep sinking against the market. A flat yield curve, a record losing streak and a failed Indiana ",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     }
