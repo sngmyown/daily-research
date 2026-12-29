@@ -1,14 +1,13 @@
 {
-  "updated_at": "2026-12-28 10:56 KST",
+  "updated_at": "2026-12-29 13:07 KST",
   "metrics": {
     "us10y": {
-      "value": 5.028,
+      "value": 5.036,
       "prev_day": 5.028,
-      "prev_week": 4.971,
-      "prev_month": 4.904,
-      "prev_year": 4.136,
+      "prev_week": 5.01,
+      "prev_month": 4.936,
+      "prev_year": 4.116,
       "history": [
-        4.937,
         4.929,
         4.883,
         4.859,
@@ -19,18 +18,18 @@
         5.01,
         5.011,
         5.028,
-        5.028
+        5.028,
+        5.036
       ],
-      "note": "5.03% — 고금리 / Gold 불리"
+      "note": "5.04% — 고금리 / Gold 불리"
     },
     "dxy": {
-      "value": 106.239,
-      "prev_day": 106.06,
-      "prev_week": 106.16,
-      "prev_month": 104.01,
+      "value": 106.464,
+      "prev_day": 106.4,
+      "prev_week": 106.11,
+      "prev_month": 104.39,
       "prev_year": 98.04,
       "history": [
-        105.67,
         105.51,
         105.92,
         105.72,
@@ -41,18 +40,18 @@
         106.11,
         106.37,
         106.06,
-        106.239
+        106.4,
+        106.464
       ],
-      "note": "106.24 — 달러 강세 / 신흥국 부담"
+      "note": "106.46 — 달러 강세 / 신흥국 부담"
     },
     "wti": {
-      "value": 80.57,
-      "prev_day": 80.93,
-      "prev_week": 81.94,
-      "prev_month": 83.08,
+      "value": 80.88,
+      "prev_day": 79.89,
+      "prev_week": 84.34,
+      "prev_month": 82.4,
       "prev_year": 58.08,
       "history": [
-        81.91,
         77.2,
         77.52,
         76.08,
@@ -63,18 +62,18 @@
         84.34,
         81.29,
         80.93,
-        80.57
+        79.89,
+        80.88
       ],
-      "note": "$80.57 — 적정 범위 (70~85)"
+      "note": "$80.88 — 적정 범위 (70~85)"
     },
     "gold": {
-      "value": 3628.6001,
-      "prev_day": 3646.7,
-      "prev_week": 3635.8999,
-      "prev_month": 3639.6001,
+      "value": 3625.0,
+      "prev_day": 3603.1001,
+      "prev_week": 3607.3,
+      "prev_month": 3665.8,
       "prev_year": 4343.6001,
       "history": [
-        3745.8,
         3743.7,
         3689.6001,
         3738.1001,
@@ -85,26 +84,13 @@
         3607.3,
         3618.6001,
         3646.7,
-        3628.6001
+        3603.1001,
+        3625.0
       ],
-      "note": "$3,629 — US10Y·DXY 하락 시 강세"
+      "note": "$3,625 — US10Y·DXY 하락 시 강세"
     }
   },
   "economic_announcements": [
-    {
-      "name": "Dallas Fed Manufacturing Index",
-      "actual": "미발표",
-      "forecast": "—",
-      "previous": "6.8",
-      "status": "upcoming"
-    },
-    {
-      "name": "Fed Balance Sheet",
-      "actual": "미발표",
-      "forecast": "—",
-      "previous": "6.74968",
-      "status": "upcoming"
-    },
     {
       "name": "Dallas Fed Services Revenues Index",
       "actual": "미발표",
@@ -122,7 +108,7 @@
     {
       "name": "Chicago PMI",
       "actual": "미발표",
-      "forecast": "55.9",
+      "forecast": "56",
       "previous": "57.4",
       "status": "upcoming"
     },
@@ -143,27 +129,34 @@
     {
       "name": "Continuing Jobless Claims",
       "actual": "미발표",
-      "forecast": "—",
+      "forecast": "1679",
       "previous": "1652",
+      "status": "upcoming"
+    },
+    {
+      "name": "Fed Balance Sheet",
+      "actual": "미발표",
+      "forecast": "—",
+      "previous": "6.75806",
       "status": "upcoming"
     }
   ],
   "key_news": [
     {
-      "title": "S&P 500's Christmas Rally Shares One Uncomfortable Trait With 2008",
-      "body": "The S&P 500 rally of 6.6% in four days is a move mostly seen in market crises since 1950. See what happened next.",
+      "title": "Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate",
+      "body": "Two chip giants carry almost half the load.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "Will the S&P 500 End 2026 as a \"Bad\" Year, or a \"Normal\" Year? History Shows 1 I",
-      "body": "A few weeks ago, the S&P 500 seemed headed for a bad year, with a nearly 0% return in 2026. But suddenly, the stock market is looking surprisingly normal.",
+      "title": "Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Overnight Amid Cuba Attacks — DIA",
+      "body": "The U.S. launched strikes on Cuba’s capital, Havana, on Monday, destroying a military facility and a naval shipyard, sending markets lower after two consecutive sessions of gains.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "5 Smartest Consumer Stocks to Buy as Tech Stocks Stumble",
-      "body": "Technology stocks are facing mounting pressure from elevated valuations, profit-taking, and growing concerns about whether massive AI investments will generate sufficient returns. But as investors rec",
+      "title": "Options Trader Quits Their $100K-a-Year Job Cleaning Sewage Pipes After Making $",
+      "body": "Quick Read An options trader says a $1,000 trading account generated more than $200,000 in two weeks, including $109,290 in a single day trading S&P 500 index options. The trader owns a home, has no d",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     }
