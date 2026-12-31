@@ -1,14 +1,13 @@
 {
-  "updated_at": "2026-12-30 11:26 KST",
+  "updated_at": "2026-12-31 11:09 KST",
   "metrics": {
     "us10y": {
-      "value": 5.064,
-      "prev_day": 5.036,
-      "prev_week": 5.011,
+      "value": 5.056,
+      "prev_day": 5.064,
+      "prev_week": 5.028,
       "prev_month": 4.923,
-      "prev_year": 4.116,
+      "prev_year": 4.13,
       "history": [
-        4.883,
         4.859,
         4.839,
         4.895,
@@ -19,18 +18,18 @@
         5.028,
         5.028,
         5.036,
-        5.064
+        5.064,
+        5.056
       ],
       "note": "5.06% — 고금리 / Gold 불리"
     },
     "dxy": {
-      "value": 106.772,
-      "prev_day": 106.4,
-      "prev_week": 106.37,
-      "prev_month": 104.39,
-      "prev_year": 98.24,
+      "value": 107.019,
+      "prev_day": 106.81,
+      "prev_week": 106.06,
+      "prev_month": 104.72,
+      "prev_year": 98.28,
       "history": [
-        105.51,
         105.92,
         105.72,
         106.62,
@@ -41,18 +40,18 @@
         106.37,
         106.06,
         106.4,
-        106.772
+        106.81,
+        107.019
       ],
-      "note": "106.77 — 달러 강세 / 신흥국 부담"
+      "note": "107.02 — 달러 강세 / 신흥국 부담"
     },
     "wti": {
-      "value": 78.24,
-      "prev_day": 78.93,
-      "prev_week": 81.29,
-      "prev_month": 82.4,
-      "prev_year": 57.95,
+      "value": 77.74,
+      "prev_day": 76.36,
+      "prev_week": 80.93,
+      "prev_month": 86.41,
+      "prev_year": 57.42,
       "history": [
-        77.52,
         76.08,
         78.34,
         81.51,
@@ -63,18 +62,18 @@
         80.93,
         79.89,
         78.93,
-        78.24
+        76.36,
+        77.74
       ],
-      "note": "$78.24 — 적정 범위 (70~85)"
+      "note": "$77.74 — 적정 범위 (70~85)"
     },
     "gold": {
-      "value": 3560.0,
-      "prev_day": 3564.2,
-      "prev_week": 3618.6001,
-      "prev_month": 3665.8,
-      "prev_year": 4386.2998,
+      "value": 3521.6001,
+      "prev_day": 3533.6001,
+      "prev_week": 3646.7,
+      "prev_month": 3627.7,
+      "prev_year": 4341.1001,
       "history": [
-        3689.6001,
         3738.1001,
         3638.8,
         3734.6001,
@@ -85,19 +84,13 @@
         3646.7,
         3603.1001,
         3564.2,
-        3560.0
+        3533.6001,
+        3521.6001
       ],
-      "note": "$3,560 — US10Y·DXY 하락 시 강세"
+      "note": "$3,522 — US10Y·DXY 하락 시 강세"
     }
   },
   "economic_announcements": [
-    {
-      "name": "Chicago PMI",
-      "actual": "미발표",
-      "forecast": "56",
-      "previous": "57.4",
-      "status": "upcoming"
-    },
     {
       "name": "Jobless Claims 4-week Average",
       "actual": "미발표",
@@ -129,20 +122,20 @@
   ],
   "key_news": [
     {
-      "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
-      "body": "Investing.com-- U.S. stock futures were little changed on Tuesday evening after Wall Street ended lower for a second consecutive session, while investors looked ahead to fresh signals on the Federal R",
+      "title": "Is The Stock Market Open On New Year’s Eve? Here Are NYSE, Nasdaq Trading Hours ",
+      "body": "The S&P 500 risks ending the year with four consecutive monthly losses for the first time since 1941.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "The Stock Market Is Sounding an Alarm for the First Time in Nearly 30 Years. Her",
-      "body": "Valuations are approaching levels reminiscent of the dot-com bubble.",
+      "title": "U.S. stock futures steady after Wall Street’s third straight decline",
+      "body": "Investing.com-- U.S. stock futures were little changed on Wednesday evening after Wall Street declined for a third consecutive session, as investors weighed a more hawkish Federal Reserve outlook and ",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "Why Brink's Stock Topped the Market on Tuesday",
-      "body": "An analyst at a prominent white-shoe investment bank substantially raised his price target.",
+      "title": "If a Stock Market Crash Does Hit in 2027, History Says How This Kind of Year Ten",
+      "body": "How much stocks rise before a sell-off could decide how the year turns out.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     }
