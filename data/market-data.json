@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 11:27 KST",
+  "updated_at": "2027-01-02 11:25 KST",
   "metrics": {
     "us10y": {
       "value": 5.2,
@@ -24,7 +24,7 @@
       "note": "5.20% — 고금리 / Gold 불리"
     },
     "dxy": {
-      "value": 107.447,
+      "value": 107.44,
       "prev_day": 107.0,
       "prev_week": 106.06,
       "prev_month": 104.72,
@@ -41,12 +41,12 @@
         106.4,
         106.81,
         107.0,
-        107.447
+        107.44
       ],
-      "note": "107.45 — 달러 강세 / 신흥국 부담"
+      "note": "107.44 — 달러 강세 / 신흥국 부담"
     },
     "wti": {
-      "value": 80.64,
+      "value": 80.87,
       "prev_day": 76.36,
       "prev_week": 80.93,
       "prev_month": 86.41,
@@ -63,12 +63,12 @@
         79.89,
         78.93,
         76.36,
-        80.64
+        80.87
       ],
-      "note": "$80.64 — 적정 범위 (70~85)"
+      "note": "$80.87 — 적정 범위 (70~85)"
     },
     "gold": {
-      "value": 3588.8999,
+      "value": 3596.7,
       "prev_day": 3533.6001,
       "prev_week": 3646.7,
       "prev_month": 3627.7,
@@ -85,9 +85,9 @@
         3603.1001,
         3564.2,
         3533.6001,
-        3588.8999
+        3596.7
       ],
-      "note": "$3,589 — US10Y·DXY 하락 시 강세"
+      "note": "$3,597 — US10Y·DXY 하락 시 강세"
     }
   },
   "economic_announcements": [
@@ -97,24 +97,52 @@
       "forecast": "—",
       "previous": "—",
       "status": "upcoming"
+    },
+    {
+      "name": "ISM Manufacturing Employment",
+      "actual": "미발표",
+      "forecast": "—",
+      "previous": "54.2",
+      "status": "upcoming"
+    },
+    {
+      "name": "ISM Manufacturing New Orders",
+      "actual": "미발표",
+      "forecast": "—",
+      "previous": "56.9",
+      "status": "upcoming"
+    },
+    {
+      "name": "ISM Manufacturing Prices",
+      "actual": "미발표",
+      "forecast": "69.3",
+      "previous": "70.2",
+      "status": "upcoming"
+    },
+    {
+      "name": "ISM Manufacturing PMI",
+      "actual": "미발표",
+      "forecast": "55",
+      "previous": "55.4",
+      "status": "upcoming"
     }
   ],
   "key_news": [
     {
-      "title": "Why VICI Properties Inc. (VICI) Dipped More Than Broader Market Today",
-      "body": "In the most recent trading session, VICI Properties Inc. (VICI) closed at $23.23, indicating a -1.36% shift from the previous trading day.",
+      "title": "Should You Sell Your Stocks When the Market Is Shaky? Here's What 100 Years of H",
+      "body": "The market is already swinging back up after falling in October.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "Why Teladoc (TDOC) Dipped More Than Broader Market Today",
-      "body": "In the closing of the recent trading day, Teladoc (TDOC) stood at $7.72, denoting a -1.91% move from the preceding trading day.",
+      "title": "Every major Wall Street S&P 500 price target for 2027",
+      "body": "Goldman sees 8,700 and JPMorgan sees 7,700. Here’s where 16 other Wall Street targets land after a rough end to 2026.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "SolarEdge Technologies (SEDG) Dips More Than Broader Market: What You Should Kno",
-      "body": "In the closing of the recent trading day, SolarEdge Technologies (SEDG) stood at $19.69, denoting a -1.25% move from the preceding trading day.",
+      "title": "Why Critical Metals Stock Rocketed 27% Higher This Week",
+      "body": "As U.S. trade tensions with China escalate, investors found rare-earth stocks especially alluring.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     }
